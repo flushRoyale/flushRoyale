@@ -4,6 +4,8 @@ M.S. in Applied Economics student at the University of San Francisco (expected M
 
 Before USF I was a credit officer at my family's microfinance business in La Paz, Bolivia, and played online poker professionally from 2022 to 2024.
 
+**How I work with AI.** I build with AI coding agents (Claude Code and Codex). I choose the question, write the spec and the expected test values by hand before any code exists, and decide what ships; the agents write most of the code. I only trust a result I can check: in the VPP study, an R model and a separately built Python model agree on 110 of 110 rows.
+
 **Featured:** [poker-variance-lab](https://github.com/flushRoyale/poker-variance-lab). What 500,000+ hands can and can't prove about a win rate: confidence intervals, Monte Carlo drawdowns, risk of ruin, and a SQL analysis of the public Pluribus hands.
 
 **Also featured:** [Perfil Credit Bolivia](https://github.com/flushRoyale/perfil-alto-mvp) (MVP, [online demo](https://flushroyale.github.io/perfil-alto-mvp/)). Consent-based credit underwriting for market vendors in El Alto, Bolivia: a merchant shares verified QR sales, costs and debts with one lender, for one application, confirmed with a PIN. The lender gets a cash-flow analysis against its credit policy (DSCR, debt-to-income, revenue volatility, a sales −20% stress test) and a five-page PDF credit memo; the merchant sees every access and can revoke. Spanish interface for the Bolivian market, with an English mode. TypeScript, PostgreSQL with row-level security, a hash-chained audit log, 565 tests. Synthetic data only.
