@@ -2,7 +2,7 @@
 
 M.S. in Applied Economics student at the University of San Francisco (expected May 2028) and part-time research assistant, building chatbots that explain financial concepts like credit and risk.
 
-Before USF I was a credit officer at my family's microfinance business in La Paz, Bolivia, and played online poker professionally from 2022 to 2024.
+Before USF I was a credit officer at my family's business in La Paz, Bolivia, managing microfinance credit for clients financing work vehicles, and I played online poker professionally from 2022 to 2024.
 
 **How I work with AI.** I build with AI coding agents (Claude Code and Codex). I choose the question, write the spec and the expected test values by hand before any code exists, and decide what ships; the agents write most of the code. I only trust a result I can check: in the VPP study, an R model and a separately built Python model agree on 110 of 110 rows.
 
