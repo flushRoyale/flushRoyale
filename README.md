@@ -1,7 +1,7 @@
-<a href="https://flushroyale.github.io">
+<a href="https://jhonpoolcastro.com">
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="cards/dark/header.svg">
-<img src="cards/light/header.svg" width="100%" alt="Jhon Castro. Credit risk, measured in the tails. M.S. Applied Economics, USF. Risk, econometrics, LLMs. flushroyale.github.io">
+<img src="cards/light/header.svg" width="100%" alt="Jhon Pool Castro. Credit risk, measured in the tails. M.S. Applied Economics, USF. Risk, econometrics, LLMs. jhonpoolcastro.com">
 </picture>
 </a>
 
@@ -50,9 +50,9 @@ Before USF I was a credit officer at my family's business in La Paz, Bolivia, ma
 
 ### Perfil Credit Bolivia in action
 
-[Perfil Credit Bolivia](https://github.com/flushRoyale/perfil-credit-bolivia) (MVP, [online demo](https://flushroyale.github.io/perfil-credit-bolivia/)). Consent-based credit underwriting for market vendors in El Alto, Bolivia: a merchant shares verified QR sales, costs and debts with one lender, for one application, confirmed with a PIN. The lender gets a cash-flow analysis against its credit policy (DSCR, debt-to-income, revenue volatility, a sales −20% stress test) and a five-page PDF credit memo; the merchant sees every access and can revoke. Spanish interface for the Bolivian market, with an English mode. TypeScript, PostgreSQL with row-level security, a hash-chained audit log, 565 tests. Synthetic data only.
+[Perfil Credit Bolivia](https://github.com/flushRoyale/perfil-credit-bolivia) (MVP, [online demo](https://jhonpoolcastro.com/perfil-credit-bolivia/)). Consent-based credit underwriting for market vendors in El Alto, Bolivia: a merchant shares verified QR sales, costs and debts with one lender, for one application, confirmed with a PIN. The lender gets a cash-flow analysis against its credit policy (DSCR, debt-to-income, revenue volatility, a sales −20% stress test) and a five-page PDF credit memo; the merchant sees every access and can revoke. Spanish interface for the Bolivian market, with an English mode. TypeScript, PostgreSQL with row-level security, a hash-chained audit log, 565 tests. Synthetic data only.
 
 <p align="center"><a href="https://github.com/flushRoyale/perfil-credit-bolivia"><img src="assets/perfil-alto-demo.gif" width="720" alt="Perfil Credit Bolivia demo: a merchant shares their profile with a PIN, the lender's underwriting dashboard and credit memo, and the merchant's access log"></a></p>
 <p align="center"><img src="assets/perfil-alto-memo.png" width="360" alt="Credit memorandum, page 1"> <img src="assets/perfil-alto-dashboard.jpg" width="360" alt="Underwriting ratios against the lender's policy"></p>
 
-[Website](https://flushroyale.github.io) · [LinkedIn](https://www.linkedin.com/in/jhon-pool-castro)
+[Website](https://jhonpoolcastro.com) · [LinkedIn](https://www.linkedin.com/in/jhon-pool-castro)
