@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Poker Variance Lab: Signal or luck? What a poker win rate can and can&#x27;t prove: statistics, Monte Carlo, SQL and Taleb">
+<style>
+.h{font:700 24px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+.d{font:400 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.meta{font:400 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.lbl{font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.tag{font:600 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c8102e}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 6s ease-in-out infinite}
+.late{animation-delay:.6s}
+.grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow 6s ease-out infinite}
+.pop{animation:pop 6s ease-out infinite}
+.lang{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:lang 1.2s ease-out forwards}
+@keyframes draw{0%{stroke-dashoffset:1}50%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes grow{0%{transform:scaleY(0)}25%,85%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@keyframes pop{0%{opacity:0}10%,85%{opacity:.8}100%{opacity:0}}
+@keyframes lang{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.grow,.lang{transform:none}.pop{opacity:.8}}
+</style>
+<clipPath id="c"><rect x=".5" y=".5" width="599" height="249" rx="12"/></clipPath>
+<rect x=".5" y=".5" width="599" height="249" rx="12" fill="#ffffff"/>
+<rect x="0" y="0" width="6" height="250" fill="#c8102e" clip-path="url(#c)"/>
+<rect x=".5" y=".5" width="599" height="249" rx="12" fill="none" stroke="#d1d9e0"/>
+<text x="28" y="48" class="h">Poker Variance Lab</text>
+<text x="28" y="88" class="d">Signal or luck? What a poker win rate can and</text><text x="28" y="110" class="d">can&#x27;t prove: statistics, Monte Carlo, SQL and</text><text x="28" y="132" class="d">Taleb</text>
+<g transform="translate(418,88)"><path d="M0,70 L156,7.4" stroke="#59636e" stroke-dasharray="4 4" fill="none" stroke-width="1.5"/>
+<path class="draw" d="M0.0,70.0 L2.6,65.8 L5.2,67.8 L7.8,64.4 L10.4,57.1 L13.0,53.3 L15.6,41.8 L18.2,46.7 L20.8,45.1 L23.4,48.8 L26.0,53.0 L28.6,53.1 L31.2,50.6 L33.8,46.7 L36.4,42.3 L39.0,26.2 L41.6,19.4 L44.2,29.0 L46.8,26.6 L49.4,29.7 L52.0,32.1 L54.6,22.2 L57.2,22.7 L59.8,34.7 L62.4,31.5 L65.0,32.4 L67.6,39.2 L70.2,44.3 L72.8,47.4 L75.4,46.5 L78.0,48.3 L80.6,46.8 L83.2,33.4 L85.8,37.7 L88.4,42.1 L91.0,42.7 L93.6,34.3 L96.2,37.9 L98.8,27.2 L101.4,34.9 L104.0,40.8 L106.6,40.1 L109.2,44.8 L111.8,47.9 L114.4,43.8 L117.0,37.9 L119.6,36.1 L122.2,36.8 L124.8,26.8 L127.4,23.0 L130.0,23.5 L132.6,14.3 L135.2,19.3 L137.8,17.1 L140.4,11.6 L143.0,10.6 L145.6,13.4 L148.2,10.0 L150.8,12.6 L153.4,15.5" stroke="#c8102e" fill="none" stroke-width="2.5" pathLength="1"/></g>
+<rect x="28" y="196" width="544" height="8" rx="4" fill="#f6f8fa"/><rect class="lang" style="animation-delay:0.0s" x="28.0" y="196" width="544.0" height="8" fill="#3572A5"/>
+<circle cx="33" cy="226" r="5" fill="#3572A5"/><text x="43" y="231" class="meta">Python 100%</text><text x="572" y="231" text-anchor="end" class="meta">★ 0   ⑂ 0</text>
+</svg>

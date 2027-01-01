@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="VPP Value Study: Do virtual power plants create value for households? Two independent models (R and Python) on real 2026 CAISO and NYISO prices. ECON 630 final project with a classmate">
+<style>
+.h{font:700 24px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc}
+.d{font:400 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9198a1}
+.meta{font:400 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9198a1}
+.lbl{font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#9198a1}
+.tag{font:600 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#ff5a6e}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 6s ease-in-out infinite}
+.late{animation-delay:.6s}
+.grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow 6s ease-out infinite}
+.pop{animation:pop 6s ease-out infinite}
+.lang{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:lang 1.2s ease-out forwards}
+@keyframes draw{0%{stroke-dashoffset:1}50%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes grow{0%{transform:scaleY(0)}25%,85%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@keyframes pop{0%{opacity:0}10%,85%{opacity:.8}100%{opacity:0}}
+@keyframes lang{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.grow,.lang{transform:none}.pop{opacity:.8}}
+</style>
+<clipPath id="c"><rect x=".5" y=".5" width="599" height="249" rx="12"/></clipPath>
+<rect x=".5" y=".5" width="599" height="249" rx="12" fill="#0d1117"/>
+<rect x="0" y="0" width="6" height="250" fill="#ff5a6e" clip-path="url(#c)"/>
+<rect x=".5" y=".5" width="599" height="249" rx="12" fill="none" stroke="#3d444d"/>
+<text x="28" y="48" class="h">VPP Value Study</text><text x="572" y="40" text-anchor="end" class="tag">live demo</text>
+<text x="28" y="88" class="d">Do virtual power plants create value for</text><text x="28" y="110" class="d">households? Two independent models (R and</text><text x="28" y="132" class="d">Python) on real 2026 CAISO and NYISO prices.</text><text x="28" y="154" class="d">ECON 630 final project with a classmate</text>
+<g transform="translate(418,88)"><path class="draw" d="M0.0,45.0 L7.5,42.4 L15.0,38.1 L22.5,31.7 L30.0,24.5 L37.5,19.1 L45.0,18.0 L52.5,22.4 L60.0,31.1 L67.5,41.5 L75.0,50.6 L82.5,56.3 L90.0,58.7 L97.5,59.3 L105.0,59.9 L112.5,61.9 L120.0,64.6 L127.5,66.1 L135.0,64.2 L142.5,57.8 L150.0,47.6" stroke="#ff5a6e" fill="none" stroke-width="5" opacity=".35" pathLength="1"/>
+<path class="draw late" d="M0.0,45.0 L7.5,42.4 L15.0,38.1 L22.5,31.7 L30.0,24.5 L37.5,19.1 L45.0,18.0 L52.5,22.4 L60.0,31.1 L67.5,41.5 L75.0,50.6 L82.5,56.3 L90.0,58.7 L97.5,59.3 L105.0,59.9 L112.5,61.9 L120.0,64.6 L127.5,66.1 L135.0,64.2 L142.5,57.8 L150.0,47.6" stroke="#f0f6fc" fill="none" stroke-width="1.8" stroke-dasharray="1" pathLength="1"/>
+<text x="150" y="86" text-anchor="end" class="lbl">R and Python: 110/110</text></g>
+<rect x="28" y="196" width="544" height="8" rx="4" fill="#151b23"/><rect class="lang" style="animation-delay:0.0s" x="28.0" y="196" width="387.7" height="8" fill="#3572A5"/><rect class="lang" style="animation-delay:0.1s" x="415.7" y="196" width="156.3" height="8" fill="#198CE7"/>
+<circle cx="33" cy="226" r="5" fill="#3572A5"/><text x="43" y="231" class="meta">Python 71%</text><circle cx="158.0" cy="226" r="5" fill="#198CE7"/><text x="168.0" y="231" class="meta">R 29%</text><text x="572" y="231" text-anchor="end" class="meta">★ 1   ⑂ 0</text>
+</svg>

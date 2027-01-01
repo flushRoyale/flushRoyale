@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Statistical Consequences of Fat Tails: Can I trust the average? Taleb&#x27;s Statistical Consequences of Fat Tails by simulation, plus a fat-tail detector for business data in Python, SQL and the browser">
+<style>
+.h{font:700 24px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+.d{font:400 16px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.meta{font:400 15px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.lbl{font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.tag{font:600 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c8102e}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 6s ease-in-out infinite}
+.late{animation-delay:.6s}
+.grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow 6s ease-out infinite}
+.pop{animation:pop 6s ease-out infinite}
+.lang{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:lang 1.2s ease-out forwards}
+@keyframes draw{0%{stroke-dashoffset:1}50%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes grow{0%{transform:scaleY(0)}25%,85%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+@keyframes pop{0%{opacity:0}10%,85%{opacity:.8}100%{opacity:0}}
+@keyframes lang{to{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.draw{stroke-dashoffset:0}.grow,.lang{transform:none}.pop{opacity:.8}}
+</style>
+<clipPath id="c"><rect x=".5" y=".5" width="599" height="249" rx="12"/></clipPath>
+<rect x=".5" y=".5" width="599" height="249" rx="12" fill="#ffffff"/>
+<rect x="0" y="0" width="6" height="250" fill="#c8102e" clip-path="url(#c)"/>
+<rect x=".5" y=".5" width="599" height="249" rx="12" fill="none" stroke="#d1d9e0"/>
+<text x="28" y="48" class="h">Statistical Consequences of Fat Tails</text><text x="572" y="40" text-anchor="end" class="tag">live demo</text>
+<text x="28" y="88" class="d">Can I trust the average? Taleb&#x27;s Statistical</text><text x="28" y="110" class="d">Consequences of Fat Tails by simulation, plus</text><text x="28" y="132" class="d">a fat-tail detector for business data in</text><text x="28" y="154" class="d">Python, SQL and the browser</text>
+<g transform="translate(418,88)"><path class="draw" d="M2.5,65.2 L5.1,63.3 L7.6,63.6 L10.2,62.7 L12.8,62.0 L15.3,62.8 L17.8,63.3 L20.4,61.2 L22.9,61.6 L25.5,62.0 L28.0,10.0 L30.6,14.4 L33.1,16.9 L35.7,20.1 L38.2,22.7 L40.8,25.4 L43.3,27.4 L45.9,28.2 L48.4,30.0 L51.0,31.2 L53.5,32.5 L56.1,34.0 L58.6,34.9 L61.2,35.9 L63.7,37.1 L66.3,38.2 L68.8,38.3 L71.4,39.2 L73.9,39.8 L76.5,39.8 L79.0,40.3 L81.6,39.8 L84.1,40.5 L86.7,40.8 L89.2,41.4 L91.8,40.7 L94.3,40.7 L96.9,41.3 L99.4,42.0 L102.0,42.5 L104.5,40.9 L107.1,41.4 L109.6,41.8 L112.2,35.2 L114.7,35.8 L117.3,36.4 L119.8,37.0 L122.4,37.5 L124.9,38.0 L127.5,37.8 L130.0,38.2 L132.6,37.9 L135.1,38.0 L137.7,32.8 L140.2,33.3 L142.8,33.9 L145.3,34.0 L147.9,33.0 L150.4,33.0 L153.0,33.5" stroke="#c8102e" fill="none" stroke-width="2.5" pathLength="1"/>
+<text x="154" y="86" text-anchor="end" class="lbl">the average, as data arrive</text></g>
+<rect x="28" y="196" width="544" height="8" rx="4" fill="#f6f8fa"/><rect class="lang" style="animation-delay:0.0s" x="28.0" y="196" width="298.6" height="8" fill="#3572A5"/><rect class="lang" style="animation-delay:0.1s" x="326.6" y="196" width="186.4" height="8" fill="#e34c26"/><rect class="lang" style="animation-delay:0.2s" x="513.0" y="196" width="30.9" height="8" fill="#3D6117"/><rect class="lang" style="animation-delay:0.3s" x="544.0" y="196" width="28.0" height="8" fill="#f1e05a"/>
+<circle cx="33" cy="226" r="5" fill="#3572A5"/><text x="43" y="231" class="meta">Python 55%</text><circle cx="158.0" cy="226" r="5" fill="#e34c26"/><text x="168.0" y="231" class="meta">HTML 34%</text><circle cx="264.6" cy="226" r="5" fill="#3D6117"/><text x="274.6" y="231" class="meta">TeX 6%</text><text x="572" y="231" text-anchor="end" class="meta">★ 0   ⑂ 0</text>
+</svg>
